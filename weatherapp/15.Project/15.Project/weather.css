@@ -1,0 +1,204 @@
+/* =========================
+   GENERAL STYLING
+========================= */
+body {
+  font-family: "Roboto", sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #eef2f5;
+  color: #333;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  transition: background 0.5s ease, color 0.5s ease;
+}
+
+/* =========================
+   NAVIGATION BAR
+========================= */
+nav {
+  width: 100%;
+  background-color: #005f99;
+  padding: 10px 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+nav button {
+  background-color: #007acc;
+  border: none;
+  border-radius: 5px;
+  padding: 8px 14px;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+nav button:hover {
+  background-color: #005f99;
+}
+
+/* =========================
+   WEATHER APP CONTAINER
+========================= */
+.weather-app {
+  background-color: #ffffff;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  border-radius: 10px;
+  margin-top: 40px;
+  padding: 30px 40px;
+  text-align: center;
+  max-width: 450px;
+  width: 90%;
+}
+
+/* =========================
+   APP LOGO
+========================= */
+.app-logo {
+  width: 120px;
+  height: auto;
+  display: block;
+  margin: 0 auto 15px;
+  animation: float 4s ease-in-out infinite;
+  filter: drop-shadow(0 8px 15px rgba(0, 0, 0, 0.25));
+}
+
+/* Logo Animation */
+@keyframes float {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+/* =========================
+   HEADING
+========================= */
+.weather-app h1 {
+  font-size: 24px;
+  color: #005f99;
+  margin-bottom: 20px;
+}
+
+/* =========================
+   SEARCH BOX
+========================= */
+.search-box {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+#search-text {
+  flex: 1;
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+#search-text:focus {
+  border-color: #007acc;
+  outline: none;
+}
+
+/* Search Button */
+#search-button {
+  background-color: #007acc;
+  color: #fff;
+  font-size: 15px;
+  font-weight: bold;
+  border: none;
+  border-radius: 5px;
+  padding: 10px 18px;
+  cursor: pointer;
+}
+
+#search-button:hover {
+  background-color: #005f99;
+}
+
+/* =========================
+   WEATHER INFO
+========================= */
+#weatherInfo {
+  margin-top: 25px;
+}
+
+#city-name {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+#weather-icon {
+  width: 90px;
+  height: 90px;
+}
+
+#temperature {
+  font-size: 28px;
+  color: #ff5722;
+  margin: 10px 0;
+}
+
+#weather-type {
+  font-size: 18px;
+  text-transform: capitalize;
+  margin-bottom: 15px;
+}
+
+#weatherInfo p {
+  font-size: 16px;
+  margin: 6px 0;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+@media (max-width: 600px) {
+  .weather-app {
+    padding: 20px;
+  }
+
+  #temperature {
+    font-size: 24px;
+  }
+
+  .app-logo {
+    width: 90px;
+  }
+}
+
+/* =========================
+   WEATHER-BASED BACKGROUNDS
+========================= */
+body.sunny {
+  background: linear-gradient(to bottom, #f7b733, #fc4a1a);
+  color: #fff;
+}
+
+body.cloudy {
+  background: linear-gradient(to bottom, #d7d2cc, #304352);
+  color: #fff;
+}
+
+body.rainy {
+  background: linear-gradient(to bottom, #000046, #1cb5e0);
+  color: #fff;
+}
+
+body.snowy {
+  background: linear-gradient(to bottom, #83a4d4, #b6fbff);
+  color: #333;
+}
+
+body.stormy {
+  background: linear-gradient(to bottom, #2c3e50, #bdc3c7);
+  color: #fff;
+}
